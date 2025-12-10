@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Vehículos - ParkSafe</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <img src="img/logo parksafe.png" alt="parksafe logo" class="logo">
+        <h1>Registro de Vehículos</h1>
+
+        <form id="registroForm">
+            <select id="tipo" required>
+                <option value="">Seleccione tipo</option>
+                <option value="carro">Carro</option>
+                <option value="moto">Moto</option>
+            </select>
+
+            <input type="text" id="placa" placeholder="Placa del vehículo" required>
+            <button type="submit">Registrar Entrada</button>
+        </form>
+
+        <p id="mensajeRegistro"></p>
+        <a href="salida.html" class="link">Ir a salida de vehículos</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
